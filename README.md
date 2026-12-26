@@ -1,7 +1,5 @@
 # Force Passport for safe cobot disassembly
 
-Simulation code for the research proposal *Force Passport for Safe Cobot Disassembly: Reinforcement-Learning Recovery and VLA Task Selection under a Joint-Specific Force Limit* (Saumya Ezhil, VIT Chennai).
-
 A one-axis pull-out model: each joint has a random tightness, and some joints are seized. A "passport" limit is computed from the assembly force of that joint and compared with a single fixed limit.
 
 ## Layout
@@ -24,5 +22,4 @@ Gazebo steps are in `ros2_ws/README.md`.
 - MATLAB learned policy (500 held-out joints): passport limit removed 97.9% of healthy joints, 2.1% over the limit, no damage; fixed limit damaged 20.6% of seized joints, passport limit none. The network never chose the abort action, and REINFORCE added at most a small gain over the cloned start.
 - Gazebo uses constant Coulomb friction, so it tests the ramp controller and limit logic, not the learned policy; only 3 of 40 joints were seized in the reported run.
 
-## License
-MIT, see `LICENSE`.
+
